@@ -1,0 +1,37 @@
+# Gradle
+.gradle/
+build/
+target/
+out/
+
+# Gradle Wrapper
+!gradle/wrapper/gradle-wrapper.jar
+
+# Kotlin
+.kotlin/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Environment Files
+.env
+.env.*
+!.env.example
+
+# Application Config
+application-local.properties
+application-local.yml
+application-local.yaml
+
+# Logs
+logs/
+*.log
+
+# Docker
+docker-compose.override.yml
+docker-compose.local.yml
+
+# OS Files
+.DS_Store
+Thumbs.db
